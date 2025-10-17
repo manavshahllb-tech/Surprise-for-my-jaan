@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photo Slideshow</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="floating-hearts"></div>
+    <main class="page slideshow">
+        <div class="slide-container">
+            <div class="slide">
+                <img src="shifuu2.jpg" alt="Photo 1" />
+                <figcaption>Your smile lights up my world meri jaanu ✨</figcaption>
+            </div>
+            <div class="slide">
+                <img src="shifuu1.jpg" alt="Photo 2" />
+                <figcaption>Every glance, every laugh — pure magic my puchkuu 💕</figcaption>
+            </div>
+        </div>
+        <button class="music-toggle" id="musicToggle" title="Toggle Music">🎵</button>
+        <div id="musicPlayer" class="hidden">
+            <iframe width="300" height="80" src="https://youtube.com/shorts/LF6g-fb0kh4?si=0vRAyq_Q7da0ZMmF" title="Surprise Song" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <button class="next-btn" onclick="navigate('page3.html')">Next ➜</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
